@@ -1,7 +1,6 @@
-# Local reference image (keep research CSV files tracked)
+# Local reference image (keep CSV research data tracked)
 /digitize_image/Pasted image 20261009114112.png
-
-# Python environments and generated files
+# Python environments and generated caches
 .venv/
 venv/
 __pycache__/
@@ -10,12 +9,9 @@ __pycache__/
 .mypy_cache/
 .ruff_cache/
 .ipynb_checkpoints/
-
-# Local secrets
+# Local credentials and machine settings
 .env
 .env.*
 !.env.example
-
-# Operating system clutter
 .DS_Store
 Thumbs.db
